@@ -1,56 +1,56 @@
-# 💫 About Me
-I'm a backend and system developer with a solid foundation in embedded systems, automation, and real-time monitoring. I specialize in Laravel, Python, and IoT integrations with a strong focus on backend API, hardware communication, and internal system tools.
+# Hi, I'm Abrisam 👋
 
-🚆 **Latest Work**:  
-• Public train infrastructure monitoring system for LRT/Monorail (Prasarana)  
-• River monitoring stations (MBSJ) with PLC, MQTT, and CCTV integration  
-• Radiation sensor firmware for ATOM’s environmental monitoring  
-• e-Pelelong Selangor system with SelGDX, e-Tanah, and payment integration  
-• Perodua Training Center - IoT modules and AI training initiatives  
+**Backend & systems engineer who connects software to the real world.**
 
-📡 **Skills**: Laravel, Flask, MQTT, Docker, OAuth, n8n (studied), server administration, CI/CD, hardware-software integration  
-🤝 **Collaboration**: Always open to projects involving system integration, custom dashboards, backend automation, and IoT protocols  
-🧠 **Learning**: Open source ML workflows (Ollama, TensorFlow) and scalable backend pattern design  
-🕘 **Freelance**: Available weeknights (9PM–12AM GMT+8) for short-term or consulting projects
+I build the parts of a system that users rarely see but always depend on: APIs, authentication,
+data pipelines, and the link between servers and physical hardware. My work runs train lines,
+river stations, radiation sensors and government services. It has to stay up, report accurately
+and recover cleanly.
 
----
+### What I do
+- **Backend platforms:** Laravel and Python services, REST APIs, multi-tenant SaaS, SSO and OAuth2
+- **Hardware integration:** PLCs, ESP32, Modbus and MQTT, from the sensor to the dashboard
+- **Real-time monitoring:** live telemetry, alerting, CCTV and siren triggers
+- **Ops:** Linux servers, Docker, Nginx and CI/CD; I deploy and run what I build
 
-## 🌐 Let's Connect
+### Right now
+- 🔐 Building a **multi-tenant SSO platform** with connected apps: ticketing, CMMS, timesheets, asset inventory, remote access and a low-code App Studio
+- 🚆 Developing **real-time infrastructure monitoring** for LRT/Monorail lines
+- 🧠 Exploring **local LLMs and ML workflows** (Ollama, TensorFlow)
+
+### Work with me
+Open to system integration, custom dashboards, backend automation and IoT projects.
+🕘 Available for freelance and consulting on weeknights, **9 PM–12 AM (GMT+8)**.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abrisam-zahari)
-
----
-
-## 🧰 Tech Stack
-**Backend & Frameworks**: Laravel, Flask, FastAPI, Node.js, Vue.js, Python, etc.
-**Automation & Tools**: Docker, MQTT (Mosquitto), n8n, Node-RED, Git, CI/CD, etc.  
-**IoT & Embedded**: ESP32, PLC, Raspberry Pi, Arduino, Modbus, etc.
-**Data & API**: MySQL, PostgreSQL, REST API, OAuth2, WebSocket  
-**Cloud & Hosting**: Linux (Debian/Ubuntu), DigitalOcean, Nginx, Cloudflare, GCP
-**Dev & UI Tools**: Postman, VS Code, Figma, TailwindCSS, Bootstrap, Fontawesome, etc.
 
 ---
 
 ## 🏗️ Featured Projects
 
-- **Train Infrastructure Monitoring (Ongoing)**  
-  Real-time system for monitoring LRT/Monorail power, track conditions, and temperature.
+| Project | What I built |
+|---|---|
+| **SSO Platform + Subsystems** *(ongoing)* | Laravel SSO hub with multi-company tenancy, billing, and connected apps for ticketing, CMMS, timesheets, assets, remote access and App Studio |
+| **Train Infrastructure Monitoring** *(ongoing)* | Real-time monitoring of power, track condition and temperature for LRT/Monorail (Prasarana) |
+| **e-Pelelong Selangor** | Integration with the state data exchange (SelGDX), e-Tanah, payment gateways and notifications |
+| **River Monitoring Stations (MBSJ)** | PLC and Python sensor system with MQTT, CCTV uploads and a custom audio siren |
+| **Environmental Radiation Monitoring (ATOM)** | Firmware and backend for land and underwater radiation sensors across Malaysia |
+| **Perodua Training Center** | IoT and embedded modules for smart-factory training; trained staff on AI |
 
-- **e-Pelelong Selangor**  
-  Developed full integration with state Data Exchange Api (SelGDX), e-Tanah, payment gateways, and notification systems.
+---
 
-- **River Monitoring Station (MBSJ)**  
-  Designed PLC + Python sensor data system with MQTT + CCTV uploads + Custom Audio Siren
-
-- **Environmental Radiation Monitoring (ATOM)**  
-  Created custom firmware and backend for radiation sensors across Malaysia (Underwater & Land)
-
-- **Perodua Training Center Modules**  
-  Trained staff on AI, developed embedded tools, supported development of smart factory modules.
+## 🧰 Tech Stack
+- **Backend:** Laravel, Flask, FastAPI, Node.js, Python
+- **Frontend:** Vue.js, TailwindCSS, Bootstrap
+- **Data & APIs:** MySQL, PostgreSQL, REST, OAuth2/SSO, WebSocket
+- **Automation:** Docker, MQTT (Mosquitto), Node-RED, n8n, CI/CD, Git
+- **IoT & Embedded:** ESP32, Raspberry Pi, Arduino, PLC, Modbus
+- **Infrastructure:** Linux (Debian/Ubuntu), Nginx, Cloudflare, DigitalOcean, GCP
+- **Tools:** VS Code, Postman, Figma
 
 ---
 
 ## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=abrisamuelz&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=abrisamuelz&theme=catppuccin_mocha&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abrisamuelz&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
+![](https://github-readme-stats.vercel.app/api?username=abrisamuelz&theme=catppuccin_mocha&include_all_commits=true&count_private=true)
+![](https://streak-stats.demolab.com/?user=abrisamuelz&theme=catppuccin_mocha)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=abrisamuelz&theme=catppuccin_mocha&layout=compact)
